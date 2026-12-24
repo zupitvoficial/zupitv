@@ -1,0 +1,21 @@
+ZUPI TV - pacote atualizado
+
+Alterações:
+- Inseridos os 10 depoimentos fornecidos na seção de depoimentos.
+- Aplicada a logo gráfica ZUPI TV no cabeçalho e nos quatro cartões de planos.
+
+Estrutura:
+- index.html
+- assets/zupi-logo.webp
+- assets/depoimentos/ (10 imagens)
+
+Envie o conteúdo desta pasta para a hospedagem, preservando a estrutura de diretórios.
+
+A faixa horizontal de capas enviada foi adicionada abaixo do título da seção de destaques (assets/filmes-capas.webp).
+
+Estrutura do pacote atualizado:
+- index.html
+- assets/garantia-7-dias.webp
+- assets/zupi-logo.webp
+- assets/filmes-capas.webp
+- assets/depoimentos/ (8 imagens recebidas)
